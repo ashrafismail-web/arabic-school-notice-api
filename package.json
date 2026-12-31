@@ -1,0 +1,13 @@
+{
+  "name": "arabic-school-notice-api",
+  "version": "1.0.0",
+  "description": "Bilingual Arabic/English school notice API for Railway",
+  "main": "src/server.js",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "test": "node test/smoke.js"
+  }
+}
